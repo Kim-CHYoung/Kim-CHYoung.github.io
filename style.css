@@ -1,0 +1,58 @@
+:root {
+  --bg: #fbf8f1;
+  --card: #ffffff;
+  --text: #1c1c1f;
+  --sub: #5d5a55;
+  --line: #e7e1d6;
+  --accent: #1c1c1f;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #23201c;
+    --card: #2d2a25;
+    --text: #f4efe4;
+    --sub: #bdb6a9;
+    --line: #3e3a33;
+    --accent: #f4efe4;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Segoe UI", sans-serif;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header.top { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+header.top img { width: 64px; height: 64px; border-radius: 15px; border: 1px solid var(--line); }
+header.top .name { font-size: 1.5rem; font-weight: 700; margin: 0; }
+header.top .tag { margin: 0; color: var(--sub); font-size: .95rem; }
+nav.langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 28px; }
+nav.langs a {
+  padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px;
+  color: var(--sub); text-decoration: none; font-size: .9rem; min-height: 32px;
+}
+nav.langs a.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+section.lang { display: block; }
+.js section.lang { display: none; }
+.js section.lang.on { display: block; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+p, li { color: var(--text); }
+.meta { color: var(--sub); font-size: .9rem; margin: 0 0 24px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px 20px; margin: 16px 0;
+}
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+.links a {
+  display: inline-block; padding: 10px 18px; border-radius: 999px;
+  background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600;
+}
+.links a.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+a { color: inherit; }
+footer { margin-top: 48px; color: var(--sub); font-size: .85rem; }
